@@ -2,7 +2,7 @@
 {
     internal class Student
     {
-        public string studentName;
-        public int[] studentAssignments;
+        public string StudentName { get; set; }
+        public int[] StudentAssignments { get; set; }
     }
 }
