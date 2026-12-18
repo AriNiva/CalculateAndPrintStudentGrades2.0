@@ -32,7 +32,7 @@
             // esim. -12 varaa tulostukselle vähintään 12 merkin levyisen tilan.
             // Miinusmerkki tarkoittaa, että teksti tasataan vasemmalle.
             // Jos käytetään positiivista lukua, teksti tasataan oikealle.
-            Console.WriteLine($"{"Student",-12}" + $"{"Assignments", -25}" + $"{"Total", -10}" + $"{"Average", -12}" + $"{"Grade", -5}");
+            Console.WriteLine($"{"Student",-12}{"Assignments", -25}{"Total", -10}{"Average", -12}{"Grade", -5}");
 
             // Mitä foreach tekee?
             // Ensimmäisellä kierroksella student viittaa Sophiaan, toisella kierroksella Nicolasiin jne...
@@ -68,11 +68,7 @@
 
         static string GetGrade(decimal average) 
         {
-            if (average > 100)
-            {
-                return "Assignment points can not be greater than 100";
-            }
-            else if (average >= 97)
+            if (average >= 97)
             {
                 return "A+";
             }
@@ -99,7 +95,7 @@
         {
             string assignments = string.Join(", ", student.StudentAssignments);
 
-            Console.WriteLine($"{student.StudentName, -12}" + $"{assignments, -25}" + $"{total, -10}" + $"{average, -12}" + $"{grade, -5}");
+            Console.WriteLine($"{student.StudentName, -12}{assignments, -25}{total, -10}{average, -12}{grade, -5}");
         }
     }
 }
